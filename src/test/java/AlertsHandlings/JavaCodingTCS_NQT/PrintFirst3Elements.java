@@ -12,6 +12,6 @@ public class PrintFirst3Elements{
 
         numbers.stream().limit(3).forEach(System.out::println);
     }
-    
+
 
 }

@@ -3,7 +3,7 @@ package AlertsHandlings.JavaCodingTCS_NQT;
 import java.util.Arrays;
 import java.util.List;
 
-public class SumOfNumbersDivisibleBy_3 {
+public class SumOfNumbersDivisibleBy_3{
 
     public static void main(String[] args){
 
